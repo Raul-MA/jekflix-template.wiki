@@ -1,0 +1,1 @@
+* [Open source CSS sliders](https://speckyboy.com/open-source-carousel-sliders-css/)

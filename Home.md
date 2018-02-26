@@ -1,1 +1,1 @@
-Welcome to the jekflix-template wiki!
+Welcome to the Gravitas wiki!

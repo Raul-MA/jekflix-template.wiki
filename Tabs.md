@@ -1,0 +1,1 @@
+* [Creating beautiful tabs](https://speckyboy.com/10-simple-code-snippets-creating-beautiful-tabs/)
